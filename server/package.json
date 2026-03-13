@@ -1,0 +1,28 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "AI-Powered Personal Finance Dashboard",
+  "keywords": [
+    "AI-Powered-Personal-Finance-Dashboard",
+    "Finance-Dashboard",
+    "AI-Powered",
+    "Personal-Finance-Dashboard",
+    "Finance",
+    "Dashboard"
+  ],
+  "homepage": "https://github.com/MRHABIBQURESHI/AI-Powered-Personal-Finance-Dashboard#readme",
+  "bugs": {
+    "url": "https://github.com/MRHABIBQURESHI/AI-Powered-Personal-Finance-Dashboard/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MRHABIBQURESHI/AI-Powered-Personal-Finance-Dashboard.git"
+  },
+  "license": "ISC",
+  "author": "Habib Qureshi",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
